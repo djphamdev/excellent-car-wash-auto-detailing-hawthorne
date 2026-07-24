@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excellent Car Wash & Auto Detailing - Car Wash & Auto Detailing in Hawthorne, CA 90250</title>
+<meta name="description" content="Excellent Car Wash & Auto Detailing, Car Wash & Auto Detailing serving Hawthorne, CA 90250. A confident 3D-forward presence - clear contact and services that build trust instantly.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--accent:#4f9dff;--bg:#0b0e14;--fg:#f2f3f5;--muted:#9aa0a6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;overflow-x:hidden}
+#viz{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.5;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:0 22px}
+header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.brand-logo{max-height:74px;width:auto;margin-bottom:22px;border-radius:10px;background:rgba(255,255,255,.06);padding:8px}
+header .tag{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.85rem;margin-bottom:18px}
+header h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.02;letter-spacing:-1px;max-width:16ch}
+header p{color:var(--muted);max-width:48ch;margin-top:20px;font-size:1.15rem}
+.hero-img{margin-top:30px;border-radius:16px;max-width:100%;max-height:340px;object-fit:cover;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.cta{display:inline-block;margin-top:30px;background:var(--accent);color:#07101a;font-weight:800;padding:15px 32px;border-radius:12px;text-decoration:none;font-size:1.05rem}
+section{padding:96px 0;border-top:1px solid rgba(255,255,255,.08)}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:26px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:26px;backdrop-filter:blur(6px)}
+.card h3{color:var(--accent);margin-bottom:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.shot img{width:100%;height:180px;object-fit:cover;display:block}
+.map{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.map iframe{width:100%;height:340px;border:0;display:block}
+.socials{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.soc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:var(--fg);padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+.soc:hover{border-color:var(--accent);color:var(--accent)}
+form{display:flex;flex-direction:column;gap:13px;max-width:440px;margin-top:22px}
+input,textarea{padding:13px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.35);color:var(--fg);font-size:1rem}
+footer{position:relative;z-index:1;text-align:center;padding:48px 22px;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+footer a{color:var(--accent);text-decoration:none}
+.reveal{opacity:0;transform:translateY(40px)}
+</style>
+</head>
+<body>
+<canvas id="viz"></canvas>
+<div class="wrap">
+  <header>
+    
+    <div class="tag">Modern, capable</div>
+    <h1>Excellent Car Wash & Auto Detailing</h1>
+    <p>A confident 3D-forward presence - clear contact and services that build trust instantly.</p>
+    <img class="hero-img" src="https://s10.localdatacdn.com/ca/hawthorne/4388310/original/as3QhdEiwb.jpeg" alt="Excellent Car Wash & Auto Detailing" loading="eager" onerror="this.style.display='none'">
+    <a class="cta" href="#contact">Get in touch</a>
+  </header>
+  <section id="about">
+    <h2 class="reveal">About Excellent Car Wash & Auto Detailing</h2>
+    <p class="muted reveal">Excellent Car Wash & Auto Detailing is a local Car Wash & Auto Detailing business serving Hawthorne, CA 90250. This is a preview of a refreshed web presence — built mobile-first, with smooth motion and a design that fits who you are.</p>
+  </section>
+  <section id="services">
+    <h2 class="reveal">What we do</h2>
+    <div class="grid">
+      <div class="card reveal"><h3>Local &amp; trusted</h3><p class="muted">Proudly part of the Hawthorne, CA 90250 community.</p></div>
+      <div class="card reveal"><h3>Easy to reach</h3><p class="muted">Clear contact, no phone tag.</p></div>
+      <div class="card reveal"><h3>Made for mobile</h3><p class="muted">Looks great on every screen.</p></div>
+    </div>
+  </section>
+  <section id="gallery"><h2 class="reveal">Gallery</h2><div class="shots"><div class="shot reveal"><img src="https://s10.localdatacdn.com/ca/hawthorne/4388310/original/l7u8lqkgXw.jpg" alt="Excellent Car Wash & Auto Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://s10.localdatacdn.com/ca/hawthorne/4388310/original/j7hbRkHK5y.jpg" alt="Excellent Car Wash & Auto Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://s8.localdatacdn.com/ca/hawthorne/4388310/original/XXseVCumPN.jpg" alt="Excellent Car Wash & Auto Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://s4.localdatacdn.com/ca/hawthorne/4388310/original/T6BZqORU11.jpg" alt="Excellent Car Wash & Auto Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://s3.localdatacdn.com/ca/hawthorne/4388310/original/9Li8cBT853.jpg" alt="Excellent Car Wash & Auto Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div></div></section>
+  <section id="visit"><h2 class="reveal">Find Excellent Car Wash & Auto Detailing</h2>
+      <p class="muted reveal">2401 W El Segundo Blvd, Hawthorne, CA 90250</p>
+      <div class="map reveal"><iframe src="https://www.google.com/maps?q=2401%20W%20El%20Segundo%20Blvd%2C%20Hawthorne%2C%20CA%2090250&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <a class="cta reveal" href="https://www.google.com/maps/dir/?api=1&destination=2401%20W%20El%20Segundo%20Blvd%2C%20Hawthorne%2C%20CA%2090250" target="_blank" rel="noopener">Get directions</a>
+      <div class="socials reveal"><a class="soc" href="https://www.facebook.com/profile.php?id=100064589623932" target="_blank" rel="noopener">Facebook</a></div>
+    </section>
+  <section id="contact">
+    <h2 class="reveal">Contact Excellent Car Wash & Auto Detailing</h2>
+    <p class="muted reveal">Send a quick note and we'll get back to you.</p>
+    <p class="reveal">📞 <a href="tel:(323)242-5265">(323) 242-5265</a></p>
+    <form class="reveal" onsubmit="return false">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="4" placeholder="How can we help?"></textarea>
+      <button class="cta" type="submit">Send message</button>
+    </form>
+  </section>
+</div>
+<footer><p>Excellent Car Wash & Auto Detailing — Hawthorne, CA 90250 · <a href="https://www.google.com/maps/place/Excellent+Car+Wash+%26+Auto+Detail/@33.7865944,-118.2986603,17z" target="_blank" rel="noopener">View on map</a></p></footer>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.reveal').forEach(function(el){
+  gsap.to(el,{opacity:1,y:0,duration:0.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%'}});
+});
+gsap.to('header h1',{opacity:1,duration:1.2,ease:'power2.out'});
+
+  const s=new THREE.Scene();const cam=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,0.1,100);cam.position.z=6;
+  const r=new THREE.WebGLRenderer({canvas:document.getElementById('viz'),alpha:true,antialias:true});r.setSize(innerWidth,innerHeight);
+  const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.1,1),new THREE.MeshStandardMaterial({color:0x4f9dff,metalness:0.4,roughness:0.3}));s.add(core);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(2.2,0.04,8,80),new THREE.MeshBasicMaterial({color:0x4f9dff}));ring.rotation.x=1.3;s.add(ring);
+  s.add(new THREE.AmbientLight(0xffffff,0.5));const L=new THREE.PointLight(0xffffff,2);L.position.set(5,5,5);s.add(L);
+  (function a(){core.rotation.y+=0.008;ring.rotation.z+=0.004;r.render(s,cam);requestAnimationFrame(a);})();
+  addEventListener('resize',function(){cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight);});
+</script>
+</body>
+</html>
